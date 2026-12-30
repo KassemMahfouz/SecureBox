@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SecureBox</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>SecureBox</h1><p>Your files are locked in this browser before they leave it.</p></header>
+<main>
+  <form id="login">
+    <label>Username <input id="username" autocomplete="username" required></label>
+    <label>Password <input id="password" type="password" autocomplete="current-password" required></label>
+    <button>Log in</button> <button type="button" id="register">Create account</button>
+  </form>
+  <section id="box" hidden>
+    <p><span id="who"></span> <button id="logout">Log out</button></p>
+    <form id="upload"><input type="file" id="file"> <button>Encrypt and upload</button></form>
+    <ul id="files"></ul>
+  </section>
+  <p id="msg" role="status"></p>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>
